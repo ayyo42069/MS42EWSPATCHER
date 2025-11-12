@@ -2,7 +2,7 @@
 
 use crate::patches::{PatchSet, PATCH_SETS_MAP};
 
-const VERSION_STRING_OFFSET: usize = 0x70040;
+const VERSION_STRING_OFFSET: usize = 0x48040;
 const VERSION_STRING_LENGTH: usize = 16;
 
 /// Custom error types for version detection.
@@ -10,11 +10,10 @@ const VERSION_STRING_LENGTH: usize = 16;
 pub enum VersionError {
     #[error("File is too small to contain a version string.")]
     FileTooSmall,
-    #[error("Version string at offset {0:#X} is not valid UTF-8.")]
-    InvalidUtf8(usize),
+
     #[error("Unsupported or unrecognized version. Found: '{0}'")]
     UnsupportedVersion(String),
-    #[error("Could not identify firmware version string at offset 0x70040.")]
+    #[error("Could not identify firmware version string at offset 0x48040.")]
     UnknownVersion,
 }
 

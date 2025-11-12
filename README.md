@@ -1,10 +1,10 @@
-# EWS IMMO Patcher for MS43
+# EWS IMMO Patcher for MS42
 
-A simple desktop tool to remove the EWS (immobilizer) function from BMW MS43 ECU firmware files.
+A simple desktop tool to remove the EWS (immobilizer) function from BMW MS42 ECU firmware files.
 
 ## Description
 
-This tool allows users to load a binary firmware file from a BMW MS43 ECU, automatically detect the software version, and apply the necessary patches to disable the immobilizer. This is useful for engine swaps or in cases where the original EWS module has failed.
+This tool allows users to load a binary firmware file from a BMW MS42 ECU, automatically detect the software version, and apply the necessary patches to disable the immobilizer. This is useful for engine swaps or in cases where the original EWS module has failed.
 
 The application provides a clear user interface showing the patch status of the loaded file and allows for both applying and reverting patches. A hex viewer is included to show the exact byte-level changes for each patch.
 
@@ -13,7 +13,7 @@ The application provides a clear user interface showing the patch status of the 
 ## Features
 
 -   Automatic firmware version detection.
--   Support for common MS43 versions (ca430037, ca430056, ca430066, ca430069).
+-   Support for common MS42 versions (ca0110AD, ca0110C6, ca0110C7, ca0110CA).
 -   Clear three-state patch status display (Patched, Unpatched, Unknown).
 -   One-click patch application and reversion.
 -   Side-by-side hex viewer to inspect byte-level changes.
@@ -38,7 +38,7 @@ Currently, the project must be built from source.
 ## Usage
 
 1.  Run the application executable.
-2.  Click the "Browse..." button to load your MS43 firmware file (`.bin` or `.dat`).
+2.  Click the "Browse..." button to load your MS42 firmware file (`.bin` or `.dat`).
 3.  The tool will detect the version and display the status of the three required patches (Jump, Code, DTC).
     -   `✗` (Grey): The patch is not present (original state).
     -   `✓` (Green): The patch is present.

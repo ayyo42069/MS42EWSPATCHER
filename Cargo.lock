@@ -611,7 +611,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "ewsms43"
+name = "ewsms42"
 version = "0.1.0"
 dependencies = [
  "glium",

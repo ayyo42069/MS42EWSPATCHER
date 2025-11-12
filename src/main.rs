@@ -80,7 +80,7 @@ fn apply_custom_style(ctx: &mut Context) {
 fn main() {
     let event_loop = EventLoop::new().expect("Failed to create event loop");
     let (window, display) = SimpleWindowBuilder::new()
-        .with_title("EWS IMMO Patcher MS43")
+        .with_title("EWS IMMO Patcher MS42")
         .with_inner_size(1024, 768)
         .build(&event_loop);
 

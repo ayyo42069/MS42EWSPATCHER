@@ -25,7 +25,7 @@ impl Default for AppState {
             detected_version: "N/A".to_string(),
             hardware_variant: "N/A".to_string(),
             patch_status: (PatchStatus::Unknown, PatchStatus::Unknown, PatchStatus::Unknown),
-            log: vec!["Welcome to EWS IMMO Patcher MS43!".to_string()],
+            log: vec!["Welcome to EWS IMMO Patcher MS42!".to_string()],
         }
     }
 }
