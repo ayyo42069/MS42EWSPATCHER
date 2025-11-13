@@ -139,25 +139,31 @@ pub fn render_main_window(ui: &mut Ui, app_state: &mut AppState) {
                                 PatchStatus::Unknown => ('?', red),
                             };
 
-                            let _jump_color = ui.push_style_color(imgui::StyleColor::Text, jump_color);
-                            if ui.selectable_config(format!("  {} Jump Patch", jump_char))
-                                .selected(app_state.selected_patch_index == Some(0))
-                                .build() {
-                                app_state.selected_patch_index = Some(0);
+                            {
+                                let _color = ui.push_style_color(imgui::StyleColor::Text, jump_color);
+                                if ui.selectable_config(format!("  {} Jump Patch", jump_char))
+                                    .selected(app_state.selected_patch_index == Some(0))
+                                    .build() {
+                                    app_state.selected_patch_index = Some(0);
+                                }
                             }
                             
-                            let _code_color = ui.push_style_color(imgui::StyleColor::Text, code_color);
-                            if ui.selectable_config(format!("  {} Code Patch", code_char))
-                                .selected(app_state.selected_patch_index == Some(1))
-                                .build() {
-                                app_state.selected_patch_index = Some(1);
+                            {
+                                let _color = ui.push_style_color(imgui::StyleColor::Text, code_color);
+                                if ui.selectable_config(format!("  {} Code Patch", code_char))
+                                    .selected(app_state.selected_patch_index == Some(1))
+                                    .build() {
+                                    app_state.selected_patch_index = Some(1);
+                                }
                             }
 
-                            let _dtc_color = ui.push_style_color(imgui::StyleColor::Text, dtc_color);
-                            if ui.selectable_config(format!("  {} DTC Patch", dtc_char))
-                                .selected(app_state.selected_patch_index == Some(2))
-                                .build() {
-                                app_state.selected_patch_index = Some(2);
+                            {
+                                let _color = ui.push_style_color(imgui::StyleColor::Text, dtc_color);
+                                if ui.selectable_config(format!("  {} DTC Patch", dtc_char))
+                                    .selected(app_state.selected_patch_index == Some(2))
+                                    .build() {
+                                    app_state.selected_patch_index = Some(2);
+                                }
                             }
 
                             ui.spacing();
